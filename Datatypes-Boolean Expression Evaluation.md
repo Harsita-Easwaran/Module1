@@ -27,7 +27,8 @@ print("d:",d)
 ```
 
 ## Output
-![Uploading image.png…]()
+<img width="508" height="462" alt="image" src="https://github.com/user-attachments/assets/4c79ac8b-db6e-46d7-ad00-125309e694b9" />
+
 
 ## Result
 Thus,the Python program that evaluates and prints the results of boolean and arithmetic expressions involving True and False is created successfully.
